@@ -39,11 +39,13 @@ providers need an explicit agreement about who controls any shared native flag.
 An unknown native caller remains unknown; absence of a known RimWeave contribution
 does not prove that clearing the flag is allowed.
 
-The [shared contribution contracts](../concepts/contributions.md) can describe
-attribution and report competing claims in a caller-selected scope. They do not
-intercept native `Lock`/`Unlock`, coordinate arbitrary mods, supply keys or authorize
-release. No such coordinator or equipment-state registry is added by this guide.
-Do not infer a cleanup or provider-removal policy from the native flag.
+The [shared contribution contracts](../concepts/contributions.md) and the
+[extension lock contracts](extension-locks.md) let cooperating mods attribute
+locks and route targeted release requests within a caller-selected scope. They
+do not intercept native `Lock`/`Unlock`, coordinate arbitrary third-party mods,
+supply keys or authorize release. No equipment-state registry or automatic
+native flag synchronization is added. Do not infer a cleanup or provider-removal
+policy from the native flag.
 
 ## Verified boundary
 
