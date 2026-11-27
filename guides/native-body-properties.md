@@ -8,7 +8,9 @@ description: Keep body size, health scaling and extension-defined dimensions sep
 A renderer wants to choose a visual size, while a medical mod reads the same character.
 Using a health effect's severity as a universal body dimension would give those consumers
 an agreement that its owner never declared. Start with the native value whose meaning
-matches the question; keep any extension-specific measurement with its provider.
+matches the question; keep any extension-specific measurement with its provider. To share
+extension-defined dimensions, scales or read-only value adapters across mods,
+see [declare extension body properties](extension-body-properties.md).
 
 ## Read size and health scaling separately
 

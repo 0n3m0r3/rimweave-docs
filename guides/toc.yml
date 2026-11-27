@@ -4,6 +4,8 @@
   href: target-repeated-parts.md
 - name: Read native body properties
   href: native-body-properties.md
+- name: Declare extension body properties
+  href: extension-body-properties.md
 - name: Read native apparel coverage
   href: native-apparel.md
 - name: Understand native apparel locks
