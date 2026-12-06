@@ -36,6 +36,8 @@ This evidence concerns the documented framework revision and the stated scenario
 - Guarded native removal by instance or resolved contribution identity, including an explicit `AlreadyRemoving` result for a reentrant request on the same attached instance.
 - Metadata saved through the native Scribe process, with explicit handling of unreadable saved information.
 
+The [extension preference guide](../guides/extension-preferences.md) previews the shared preference contracts ahead of their inclusion in the generated API snapshot.
+
 ## Native reference tracking
 
 The documented framework revision also includes exact native pawn and health-effect references, current-state inspection, explicitly activated tracking of supported native callbacks, and saved reference resolution with an explicit interruption at load. See [the reference scenario](../guides/health-effects.md#keep-a-reference-when-the-character-moves) and [its save/load boundary](../guides/persistence.md#save-an-exact-reference-separately).
