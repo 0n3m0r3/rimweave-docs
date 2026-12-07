@@ -12,6 +12,8 @@
   href: native-apparel-locks.md
 - name: Coordinate extension locks
   href: extension-locks.md
+- name: Evaluate candidates with extension providers
+  href: candidate-evaluation.md
 - name: Declare health contributions in XML
   href: xml-declarations.md
 - name: Remove one effect

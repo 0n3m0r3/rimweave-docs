@@ -66,3 +66,7 @@ A mod can still [remove its uniquely identified effect](../guides/removal.md) ev
 The C# entry point is `ResolveExclusiveClaim` on <xref:RimWeave.Contributions.ContributionResolver>. Responsibility names are case-sensitive strings; their meaning is an agreement between the participating mods.
 
 Mods that directly change the game without exposing these declarations remain outside this lookup. Installing RimWeave alone does not intercept their changes.
+
+When providers want to express independent opinions about a candidate,
+the caller can [consult their attributed evaluations](../guides/candidate-evaluation.md)
+and apply its own decision rules.
