@@ -16,6 +16,9 @@ RimWeave's lock contracts add a thin, domain-independent protocol on top of the
 [shared contribution contracts](../concepts/contributions.md) while leaving lock
 state, persistence, keys and authorization rules entirely with each extension.
 
+For the link between a subject and its support, see
+[describe extension attachments](extension-attachments.md).
+
 ## Keep state and rules with each provider
 
 Each cooperating lock implements `ILock<TTarget, TActor>`, which extends
