@@ -75,6 +75,8 @@ unknown information remains unknown.
 
 Cooperating mods can [declare extension apparel views](extension-apparel-views.md)
 to share visibility, coverage and protection claims for one garment and display zone.
+If your mod needs to track a temporary change in appearance during an activity,
+see [Scope temporary apparel presentation](apparel-presentation.md).
 
 ## Verified boundary
 
