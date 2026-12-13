@@ -12,6 +12,8 @@
   href: native-apparel-locks.md
 - name: Coordinate extension locks
   href: extension-locks.md
+- name: Share provider-supplied history facts
+  href: history-facts.md
 - name: Declare health contributions in XML
   href: xml-declarations.md
 - name: Remove one effect
