@@ -50,6 +50,7 @@ The API manifest identifies the framework revision used for the generated refere
 - [Read participant progress](../guides/extension-participant-progress.md)
 - [Share provider-supplied history facts](../guides/history-facts.md)
 - [Evaluate visual variants and fallbacks](../guides/presentation-fallbacks.md)
+- [Read extension preferences](../guides/extension-preferences.md)
 
 ## Native reference tracking
 
