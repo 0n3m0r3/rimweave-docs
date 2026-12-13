@@ -20,6 +20,8 @@
   href: extension-locks.md
 - name: Read extension preferences
   href: extension-preferences.md
+- name: Evaluate candidates with extension providers
+  href: candidate-evaluation.md
 - name: Collect witness reports
   href: extension-observations.md
 - name: Read what a pawn knows about an incident
