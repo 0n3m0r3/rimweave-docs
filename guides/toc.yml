@@ -28,6 +28,8 @@
   href: presentation-variants.md
 - name: Read participant progress
   href: extension-participant-progress.md
+- name: Share provider-supplied history facts
+  href: history-facts.md
 - name: Declare health contributions in XML
   href: xml-declarations.md
 - name: Remove one effect

@@ -58,3 +58,4 @@ Finally, a cause does not decide when an effect expires or whether it can be und
 
 An origin can also describe what caused a fact. Mods that need to recognize a
 replay of that fact can use a separate [occurrence key](../guides/fact-occurrences.md).
+A mod can also attach the same origin description to a [history fact](../guides/history-facts.md). In that contract, a source reference helps the consumer recognize repeated reports in its own history scope.
