@@ -549,7 +549,7 @@ Two native screenshots were reviewed for readability. These checks used programm
 | Migration or provider removal | No general migration or removal/reinstallation guarantee. The initial save/load contract assumes the required classes and definitions remain available. |
 | Automatic discovery of other mods' origins | Not implemented. A provider or explicit adapter must supply provenance. |
 | General gameplay conflict detection | Not implemented. Queries report declared identities and exclusive claims in their supplied scope. |
-| Object, equipment or activity adapters | No native adapter delivered by this preview. Generic test consumers are not such integrations. |
+| Object, equipment or activity adapters | Extensions supply their own adapters. See [Describe extension activities](../guides/extension-activities.md) for the provider-owned activity contract. |
 | RJW binary compatibility | Not promised or verified. |
 | Multiplayer determinism and performance budgets | Not verified. |
 
