@@ -133,6 +133,6 @@ events.
 
 The standalone contract tests cover observer and fact scoping, reports with
 no fields, conflicting values, source attribution, and metadata load errors.
-This guide covers a [newer framework preview](../compatibility/versions.md#guide-for-a-newer-framework-preview)
+This guide covers a [newer framework preview](../compatibility/versions.md#contracts-added-after-the-api-snapshot)
 than the generated API snapshot. The example uses the standalone contracts
 without native pawn, event or save integration.
