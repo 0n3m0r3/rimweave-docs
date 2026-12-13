@@ -55,3 +55,6 @@ Seeing a wound tells you that a health effect exists. It does not necessarily te
 Without either source of information, RimWeave cannot reconstruct the history. A custom cause being accepted and an effect being automatically discovered are two different things.
 
 Finally, a cause does not decide when an effect expires or whether it can be undone. “Created by surgery” is information for a mod to interpret, not an instruction to reverse the surgery. The [C# example](../getting-started/first-contribution.md) shows how to declare this description.
+
+An origin can also describe what caused a fact. Mods that need to recognize a
+replay of that fact can use a separate [occurrence key](../guides/fact-occurrences.md).
