@@ -33,6 +33,9 @@ For health effects, the metadata belongs to the effect already in the game's hea
 
 An identity can be declared again with the same value. Replacing it with a different identity is rejected: an existing effect should not silently become another mod's effect. If saved metadata could not be read, declarations are also refused until that problem is handled.
 
+Extensions can use the same attribution for references to information about a
+character. See [Look up subject aspect references](../guides/subject-aspect-references.md).
+
 ## Finding an effect is not changing it
 
 A lookup reports the objects it found at that moment. It does not reserve them. The game or another mod can still remove an effect after the lookup.

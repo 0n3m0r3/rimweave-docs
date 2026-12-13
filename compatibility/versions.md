@@ -39,6 +39,9 @@ This evidence concerns the documented framework revision and the stated scenario
 ## Guide for a newer framework preview
 
 [Read what a pawn knows about an incident](../guides/observer-knowledge.md) describes the standalone `RimWeave.Knowledge` contracts in a newer framework preview. The API snapshot linked above predates these contracts.
+The [subject aspect reference guide](../guides/subject-aspect-references.md)
+covers a newer preview contract for provider-owned identity, anatomy and roles.
+The API manifest identifies the revision used for the generated reference.
 
 ## Native reference tracking
 
