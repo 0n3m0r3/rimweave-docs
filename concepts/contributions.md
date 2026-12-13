@@ -44,6 +44,8 @@ That is why [removing an effect](../guides/removal.md) checks its presence again
 
 The health integration now [saves this information with the effect](../guides/persistence.md). Other kinds of objects must explicitly connect their metadata to their own saving process. After loading, read metadata from the restored object instead of keeping a reference to the old metadata object.
 
+The same attribution lets cooperating mods [describe an activity and look up its declared participants](../guides/extension-activities.md).
+
 Mods can also use contribution metadata to identify the provider and source of a [witness report](../guides/extension-observations.md).
 For an example outside health effects, see [how an incident journal reads what each pawn learned](../guides/observer-knowledge.md).
 

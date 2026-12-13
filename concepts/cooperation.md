@@ -68,3 +68,7 @@ The C# entry point is `ResolveExclusiveClaim` on <xref:RimWeave.Contributions.Co
 For visual variants, [evaluate presentation fallbacks](../guides/presentation-fallbacks.md) to check which candidates have their required resources and which usable candidates claim the same exclusive responsibility.
 
 Mods that directly change the game without exposing these declarations remain outside this lookup. Installing RimWeave alone does not intercept their changes.
+
+When providers want to express independent opinions about a candidate,
+the caller can [consult their attributed evaluations](../guides/candidate-evaluation.md)
+and apply its own decision rules.
