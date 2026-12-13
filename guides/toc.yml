@@ -24,6 +24,8 @@
   href: observer-knowledge.md
 - name: Recognize repeated deliveries of a fact
   href: fact-occurrences.md
+- name: Declare presentation variants
+  href: presentation-variants.md
 - name: Declare health contributions in XML
   href: xml-declarations.md
 - name: Remove one effect

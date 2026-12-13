@@ -44,6 +44,9 @@ covers a newer preview contract for provider-owned identity, anatomy and roles.
 The API manifest identifies the revision used for the generated reference.
 One contract described in this preview comes from a newer framework increment
 than the generated API snapshot. See the [fact occurrence guide](../guides/fact-occurrences.md).
+The [presentation variants guide](../guides/presentation-variants.md) covers a
+newer framework contract. Use a framework revision that includes
+`RimWeave.Presentation`, which is outside the API snapshot linked above.
 
 ## Native reference tracking
 
