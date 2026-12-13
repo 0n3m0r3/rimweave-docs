@@ -41,4 +41,6 @@ That is why [removing an effect](../guides/removal.md) checks its presence again
 
 The health integration now [saves this information with the effect](../guides/persistence.md). Other kinds of objects must explicitly connect their metadata to their own saving process. After loading, read metadata from the restored object instead of keeping a reference to the old metadata object.
 
+Mods can also use contribution metadata to identify the provider and source of a [witness report](../guides/extension-observations.md).
+
 Next: [describe what caused the effect](origins.md). Its cause is a separate question from which mod owns it.
