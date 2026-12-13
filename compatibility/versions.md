@@ -36,6 +36,10 @@ This evidence concerns the documented framework revision and the stated scenario
 - Guarded native removal by instance or resolved contribution identity, including an explicit `AlreadyRemoving` result for a reentrant request on the same attached instance.
 - Metadata saved through the native Scribe process, with explicit handling of unreadable saved information.
 
+The [subject aspect reference guide](../guides/subject-aspect-references.md)
+covers a newer preview contract for provider-owned identity, anatomy and roles.
+The API manifest identifies the revision used for the generated reference.
+
 ## Native reference tracking
 
 The documented framework revision also includes exact native pawn and health-effect references, current-state inspection, explicitly activated tracking of supported native callbacks, and saved reference resolution with an explicit interruption at load. See [the reference scenario](../guides/health-effects.md#keep-a-reference-when-the-character-moves) and [its save/load boundary](../guides/persistence.md#save-an-exact-reference-separately).
