@@ -36,17 +36,20 @@ This evidence concerns the documented framework revision and the stated scenario
 - Guarded native removal by instance or resolved contribution identity, including an explicit `AlreadyRemoving` result for a reentrant request on the same attached instance.
 - Metadata saved through the native Scribe process, with explicit handling of unreadable saved information.
 
-## Guide for a newer framework preview
+## Contracts added after the API snapshot
 
-[Read what a pawn knows about an incident](../guides/observer-knowledge.md) describes the standalone `RimWeave.Knowledge` contracts in a newer framework preview. The API snapshot linked above predates these contracts.
-The [subject aspect reference guide](../guides/subject-aspect-references.md)
-covers a newer preview contract for provider-owned identity, anatomy and roles.
-The API manifest identifies the revision used for the generated reference.
-One contract described in this preview comes from a newer framework increment
-than the generated API snapshot. See the [fact occurrence guide](../guides/fact-occurrences.md).
-The [presentation variants guide](../guides/presentation-variants.md) covers a
-newer framework contract. Use a framework revision that includes
-`RimWeave.Presentation`, which is outside the API snapshot linked above.
+The API manifest identifies the framework revision used for the generated reference. These guides cover newer standalone contracts. Check that the framework revision you use includes the relevant types.
+
+- [Look up subject aspect references](../guides/subject-aspect-references.md)
+- [Declare extension apparel views](../guides/extension-apparel-views.md)
+- [Scope temporary apparel presentation](../guides/apparel-presentation.md)
+- [Collect witness reports](../guides/extension-observations.md)
+- [Read what a pawn knows about an incident](../guides/observer-knowledge.md)
+- [Recognize repeated deliveries of a fact](../guides/fact-occurrences.md)
+- [Declare presentation variants](../guides/presentation-variants.md)
+- [Read participant progress](../guides/extension-participant-progress.md)
+- [Share provider-supplied history facts](../guides/history-facts.md)
+- [Evaluate visual variants and fallbacks](../guides/presentation-fallbacks.md)
 
 ## Native reference tracking
 
