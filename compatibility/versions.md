@@ -36,6 +36,21 @@ This evidence concerns the documented framework revision and the stated scenario
 - Guarded native removal by instance or resolved contribution identity, including an explicit `AlreadyRemoving` result for a reentrant request on the same attached instance.
 - Metadata saved through the native Scribe process, with explicit handling of unreadable saved information.
 
+## Contracts added after the API snapshot
+
+The API manifest identifies the framework revision used for the generated reference. These guides cover newer standalone contracts. Check that the framework revision you use includes the relevant types.
+
+- [Look up subject aspect references](../guides/subject-aspect-references.md)
+- [Declare extension apparel views](../guides/extension-apparel-views.md)
+- [Scope temporary apparel presentation](../guides/apparel-presentation.md)
+- [Collect witness reports](../guides/extension-observations.md)
+- [Read what a pawn knows about an incident](../guides/observer-knowledge.md)
+- [Recognize repeated deliveries of a fact](../guides/fact-occurrences.md)
+- [Declare presentation variants](../guides/presentation-variants.md)
+- [Read participant progress](../guides/extension-participant-progress.md)
+- [Share provider-supplied history facts](../guides/history-facts.md)
+- [Evaluate visual variants and fallbacks](../guides/presentation-fallbacks.md)
+
 ## Native reference tracking
 
 The documented framework revision also includes exact native pawn and health-effect references, current-state inspection, explicitly activated tracking of supported native callbacks, and saved reference resolution with an explicit interruption at load. See [the reference scenario](../guides/health-effects.md#keep-a-reference-when-the-character-moves) and [its save/load boundary](../guides/persistence.md#save-an-exact-reference-separately).

@@ -33,6 +33,9 @@ For health effects, the metadata belongs to the effect already in the game's hea
 
 An identity can be declared again with the same value. Replacing it with a different identity is rejected: an existing effect should not silently become another mod's effect. If saved metadata could not be read, declarations are also refused until that problem is handled.
 
+Extensions can use the same attribution for references to information about a
+character. See [Look up subject aspect references](../guides/subject-aspect-references.md).
+
 ## Finding an effect is not changing it
 
 A lookup reports the objects it found at that moment. It does not reserve them. The game or another mod can still remove an effect after the lookup.
@@ -40,5 +43,8 @@ A lookup reports the objects it found at that moment. It does not reserve them. 
 That is why [removing an effect](../guides/removal.md) checks its presence again. It is also why “one match found” and “effect removed” are separate results.
 
 The health integration now [saves this information with the effect](../guides/persistence.md). Other kinds of objects must explicitly connect their metadata to their own saving process. After loading, read metadata from the restored object instead of keeping a reference to the old metadata object.
+
+Mods can also use contribution metadata to identify the provider and source of a [witness report](../guides/extension-observations.md).
+For an example outside health effects, see [how an incident journal reads what each pawn learned](../guides/observer-knowledge.md).
 
 Next: [describe what caused the effect](origins.md). Its cause is a separate question from which mod owns it.
