@@ -21,6 +21,22 @@ These pages list the public C# types, their parameters, results and exceptions. 
 
 The [first C# example](../getting-started/first-contribution.md) shows these declarations in context.
 
+## Find newer extension contracts
+
+The generated reference covers a [specific framework revision](../compatibility/versions.md).
+For newer contracts, start with the guides on
+[equipment, materials, relations and willingness](../guides/workshop-contracts.md),
+[preferences](../guides/extension-preferences.md),
+[candidate evaluation](../guides/candidate-evaluation.md) and
+[activities](../guides/extension-activities.md).
+
+### Describe a link between a subject and a support
+
+The [extension attachments guide](../guides/extension-attachments.md) describes
+`IAttachment<TSubject, TSupport>` and `AttachmentOperations` for framework
+builds that include `RimWeave.Attachments`. Use the guide for these contracts
+until the generated API snapshot includes them.
+
 ## Work with the game's health effects
 
 | What you want to do | API |

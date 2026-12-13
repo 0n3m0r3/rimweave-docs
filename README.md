@@ -2,7 +2,7 @@
 
 The English documentation website for [RimWeave](https://github.com/0n3m0r3/rimweave), a library for RimWorld mod authors. It explains the framework through examples and provides integration guides and a generated C# API reference.
 
-The site is built with DocFX and maintained separately from the framework. It is currently a local preview; no public site is available yet.
+The site is built with DocFX and maintained separately from the framework. Read the [published developer documentation](https://0n3m0r3.github.io/rimweave-docs/) on GitHub Pages.
 
 ## Run locally
 

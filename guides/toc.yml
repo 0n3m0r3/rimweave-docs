@@ -18,12 +18,16 @@
   href: native-apparel-locks.md
 - name: Coordinate extension locks
   href: extension-locks.md
+- name: Check equipment, materials and participants
+  href: workshop-contracts.md
 - name: Read extension preferences
   href: extension-preferences.md
 - name: Evaluate candidates with extension providers
   href: candidate-evaluation.md
 - name: Describe extension activities
   href: extension-activities.md
+- name: Describe extension attachments
+  href: extension-attachments.md
 - name: Collect witness reports
   href: extension-observations.md
 - name: Read what a pawn knows about an incident

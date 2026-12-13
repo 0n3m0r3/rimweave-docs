@@ -50,7 +50,21 @@ The API manifest identifies the framework revision used for the generated refere
 - [Read participant progress](../guides/extension-participant-progress.md)
 - [Share provider-supplied history facts](../guides/history-facts.md)
 - [Evaluate visual variants and fallbacks](../guides/presentation-fallbacks.md)
+
+### Workshop and provider contracts
+
+These guides cover eight contracts tested together at
+[framework commit 5c4817c](https://github.com/0n3m0r3/rimweave/commit/5c4817ced0b49ff225f07a1a2824554df47d272d).
+The full solution passed 818 tests in Release and 837 in Debug. RimWorld
+1.7.5028 rev893 loaded the framework in headless mode with each build.
+The check covered startup. Extensions still need to verify their own
+equipment, participant and activity behavior in play.
+
+- [Check equipment, materials, directed relations and willingness](../guides/workshop-contracts.md)
 - [Read extension preferences](../guides/extension-preferences.md)
+- [Evaluate candidates with extension providers](../guides/candidate-evaluation.md)
+- [Describe extension activities](../guides/extension-activities.md)
+- [Describe extension attachments](../guides/extension-attachments.md)
 
 ## Native reference tracking
 

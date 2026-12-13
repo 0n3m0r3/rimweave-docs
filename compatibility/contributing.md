@@ -15,9 +15,9 @@ Keep the README to the project's purpose, prerequisites and startup instructions
 
 ## Review one increment
 
-Work directly on `main` for now, one coherent increment at a time. Review the local diffs and executed checks before starting another increment. The maintainer reviews, commits and pushes; staging may be delegated. Feature branches and pull requests are not used at this stage.
+Open a pull request from a dedicated branch and link any related framework changes. Review the diff, the examples and the rendered site. Verify the checks on the final revision before merging into `main`.
 
-Keep API comments, guides and examples aligned within that increment. For a public-contract change, commit the framework first, export from that clean revision, then review and commit the matching documentation. Local previews may describe uncommitted changes only when explicitly identified as such.
+Keep the API comments and examples aligned with each guide. For a contract added after the generated reference, link the guide from [Versions and changes](versions.md#contracts-added-after-the-api-snapshot). When refreshing the API, export from a clean framework commit and review the generated files together.
 
 ## Build and preview
 
@@ -114,7 +114,7 @@ This checks navigation, search, API pages, themes and mobile layout. Screenshots
 
 The validation workflow builds the site on push, pull request or manual dispatch. It checks the locally exported example fingerprints; it does not use proprietary game assemblies in CI.
 
-Publication requires separate approval and uses a manual workflow on `main`. Before the first run, publish the reviewed repository, configure GitHub Pages to use GitHub Actions and export the API from a clean framework revision. Check readiness with:
+After approval and successful validation on `main`, the delivery process dispatches the publication workflow for the merged documentation. Confirm that the Pages run succeeded for that exact revision. For a local readiness check, run the following command after building the site.
 
 ```bash
 python3 tools/check.py --publish-ready
