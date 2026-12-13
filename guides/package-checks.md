@@ -147,21 +147,22 @@ The workflow has read-only repository access and no deployment or release step.
 
 ## Test shared contracts in GitHub
 
-The same workflow runs 108 existing C# tests for contribution identity, attribution,
-origin, resolution and log formatting. A dedicated test project links the production
-source files and the original test files. It has no RimWorld references, local game
-path or substitute game types, and produces no installable framework assembly.
+The same workflow runs C# tests for contribution identity, attribution, origin,
+resolution, locks, measured properties, fact occurrences and log formatting.
+A dedicated test project links the production source files and their tests.
+It has no RimWorld references, local game path or substitute game types, and
+produces no installable framework assembly.
 
 ```bash
 dotnet test RimWeave.Contracts.Tests/RimWeave.Contracts.Tests.csproj --configuration Release
 ```
 
 Run this command from the framework repository with .NET 10. The SDK and test
-packages match the existing project. A source-only temporary checkout passed the
-suite without game assemblies or local properties; deliberately removing instance
-deduplication from its resolver made the same command fail.
+packages match the existing project. For the original contribution and logging
+suite, a source-only temporary checkout passed all 108 cases without game
+assemblies or local properties. Deliberately removing instance deduplication
+from the resolver made the same command fail.
 
-This checks the linked contracts independently of the game. Native health adapters,
-Scribe persistence, developer UI, the complete framework build and colony behavior
-still require their separate local tests. These 108 tests are a subset of the full
-suite, not 108 additional independent checks.
+This checks a subset of the full suite independently of the game. Native health
+adapters, Scribe persistence, developer UI, the complete framework build and
+colony behavior still require their separate local tests.

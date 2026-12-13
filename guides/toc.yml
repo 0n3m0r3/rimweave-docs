@@ -18,6 +18,8 @@
   href: extension-observations.md
 - name: Read what a pawn knows about an incident
   href: observer-knowledge.md
+- name: Recognize repeated deliveries of a fact
+  href: fact-occurrences.md
 - name: Declare health contributions in XML
   href: xml-declarations.md
 - name: Remove one effect

@@ -42,6 +42,8 @@ This evidence concerns the documented framework revision and the stated scenario
 The [subject aspect reference guide](../guides/subject-aspect-references.md)
 covers a newer preview contract for provider-owned identity, anatomy and roles.
 The API manifest identifies the revision used for the generated reference.
+One contract described in this preview comes from a newer framework increment
+than the generated API snapshot. See the [fact occurrence guide](../guides/fact-occurrences.md).
 
 ## Native reference tracking
 
