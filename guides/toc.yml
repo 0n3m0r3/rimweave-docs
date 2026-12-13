@@ -26,6 +26,8 @@
   href: fact-occurrences.md
 - name: Declare presentation variants
   href: presentation-variants.md
+- name: Read participant progress
+  href: extension-participant-progress.md
 - name: Declare health contributions in XML
   href: xml-declarations.md
 - name: Remove one effect
