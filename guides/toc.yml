@@ -8,6 +8,8 @@
   href: extension-body-properties.md
 - name: Read native apparel coverage
   href: native-apparel.md
+- name: Declare extension apparel views
+  href: extension-apparel-views.md
 - name: Understand native apparel locks
   href: native-apparel-locks.md
 - name: Coordinate extension locks

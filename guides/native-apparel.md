@@ -73,6 +73,9 @@ transferring ownership of its equipment state to RimWeave. Consult the relevant
 native calculation or a provider's declared contract for each additional question;
 unknown information remains unknown.
 
+Cooperating mods can [declare extension apparel views](extension-apparel-views.md)
+to share visibility, coverage and protection claims for one garment and display zone.
+
 ## Verified boundary
 
 The installed 1.7.5011 rev24 getters were inspected and exercised with three test
